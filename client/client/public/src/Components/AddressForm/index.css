@@ -1,0 +1,61 @@
+/* Address Form Styling */
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.address-form input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.address-form input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0px 0px 4px rgba(74, 144, 226, 0.4);
+}
+
+.address-form button {
+  padding: 10px 16px;
+  background: #4a90e2;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.address-form button:hover {
+  background: #357abd;
+}
+
+.address-form button:active {
+  background: #2a5d8f;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .address-form {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .address-form input,
+  .address-form button {
+    font-size: 14px;
+    padding: 9px 12px;
+  }
+}
